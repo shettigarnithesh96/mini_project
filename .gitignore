@@ -1,13 +1,15 @@
 # Python
-__pycache__/
-*.pyc
 venv/
 .venv/
-env/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.*
 
 # Flutter
 .dart_tool/
-.packages
 build/
 .flutter-plugins
 .flutter-plugins-dependencies
@@ -16,12 +18,5 @@ build/
 .vscode/
 .idea/
 
-# Environment variables
-.env
-.env.*
-
 # Logs
 *.log
-
-# Large model files
-*.gguf
