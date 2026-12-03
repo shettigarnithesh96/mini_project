@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'>
+  <rect width='100%' height='100%' fill='#FBF8FF'/>
+  <circle cx='100' cy='70' r='44' fill='#C7F9FF'/>
+  <text x='100' y='110' font-size='16' text-anchor='middle' fill='#6B7280' font-family='Arial, Helvetica, sans-serif'>Week 17</text>
+  </svg>
+    <rect width='100%' height='100%' fill='#F7FEE7'/>
+    <!-- Pear: green pear shape -->
+    <path d='M100 64 C86 64,74 86,78 104 C80 118,110 118,122 104 C128 86,114 64,100 64 Z' fill='#86efac' />
+    <path d='M98 60 L104 52 L108 60 Z' fill='#3b82f6' opacity='0.12' />
+    <text x='100' y='160' font-size='12' text-anchor='middle' fill='#374151' font-family='Arial, Helvetica, sans-serif'>Pear</text>
+  </svg>
+</svg>

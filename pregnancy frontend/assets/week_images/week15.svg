@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'>
+  <rect width='100%' height='100%' fill='#FFF1F2'/>
+  <circle cx='100' cy='70' r='44' fill='#FDE68A'/>
+  <text x='100' y='110' font-size='16' text-anchor='middle' fill='#6B7280' font-family='Arial, Helvetica, sans-serif'>Week 15</text>
+    <text x='100' y='132' font-size='12' text-anchor='middle' fill='#374151' font-family='Arial, Helvetica, sans-serif'>Apple</text>
+  </svg>
+    <rect width='100%' height='100%' fill='#FFF7F7'/>
+    <!-- Apple: red circle with green leaf -->
+    <circle cx='100' cy='96' r='28' fill='#ef4444' />
+    <path d='M92 70 C98 64, 110 66, 112 74 L106 74 C104 72, 98 68, 92 70 Z' fill='#16a34a' />
+    <text x='100' y='160' font-size='12' text-anchor='middle' fill='#374151' font-family='Arial, Helvetica, sans-serif'>Apple</text>
+  </svg>

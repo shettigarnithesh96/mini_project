@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'>
+  <rect width='100%' height='100%' fill='#fff7f3'/>
+  <circle cx='100' cy='70' r='44' fill='#FED7D7'/>
+  <text x='100' y='110' font-size='16' text-anchor='middle' fill='#6B7280' font-family='Arial, Helvetica, sans-serif'>Week 10</text>
+    <text x='100' y='132' font-size='12' text-anchor='middle' fill='#374151' font-family='Arial, Helvetica, sans-serif'>Strawberry</text>
+  </svg>
+    <rect width='100%' height='100%' fill='#FFF5F7'/>
+    <!-- Strawberry: heart-like red shape with green top -->
+    <path d='M100 60 C90 55, 70 70, 88 100 C100 118, 122 102, 122 100 C140 70, 110 55, 100 60 Z' fill='#ef4444' />
+    <path d='M96 52 C96 44, 106 44, 106 52 C106 52, 102 52, 96 52 Z' fill='#16a34a' />
+    <text x='100' y='160' font-size='12' text-anchor='middle' fill='#374151' font-family='Arial, Helvetica, sans-serif'>Strawberry</text>
